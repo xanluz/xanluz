@@ -16,6 +16,8 @@ Co-Founder & CEO of [BrickAI](https://about-us.brickailabs.com), in Lisbon. We d
 
 BrickAI is part of Cloudflare for Startups and Claude for Startups. Most of my activity is in its private repositories, so the contribution graph below shows it without repository names.
 
+My public repo [agent-team-setup](https://github.com/xanluz/agent-team-setup) shows how I set up and run my own team of AI agents.
+
 Background: senior audit consultant at Deloitte, then product manager at Banco Português de Fomento.
 
 [LinkedIn](https://www.linkedin.com/in/alexandre-m-luz/)

@@ -12,7 +12,7 @@ Co-Founder & CEO of [BrickAI](https://about-us.brickailabs.com), in Lisbon. We d
 
 - On Cloudflare's Developer Platform: Workers, Durable Objects, D1, R2, Containers, Workers AI and AI Gateway. The code is JavaScript.
 - AI coding agents write most of the code from my specifications. I approve every change before it ships.
-- A person approves before agents write to a client's systems, and bulk changes keep a saved before-state so they can be rolled back.
+- Changes agents propose to a client's data wait for a person's approval; routine jobs run within rules agreed with the client. Bulk changes keep a saved before-state so they can be rolled back.
 
 BrickAI is part of Cloudflare for Startups and Claude for Startups. Most of my activity is in its private repositories, so the contribution graph below shows it without repository names.
 
